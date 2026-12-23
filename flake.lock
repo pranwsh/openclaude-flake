@@ -37,11 +37,11 @@
     "openclaude-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797808034,
-        "narHash": "sha256-HyOBCdnB+wluRK0KbxOw3tynGoRfszub9HXcCR9itBw=",
+        "lastModified": 1797922107,
+        "narHash": "sha256-1z/rK8BcGHoeNZoPlJfauOLt9Y2y0ddesZTZSxF0OcA=",
         "ref": "refs/heads/main",
-        "rev": "13d5617a5ecdb37311824af6e6a67c125ea35d1e",
-        "revCount": 1649,
+        "rev": "8d122b0ea09c625545e2a0f8b403fcc7b5a03737",
+        "revCount": 1657,
         "type": "git",
         "url": "https://node.gitlawb.com/z6MkqDnb7Siv3Cwj7pGJq4T5EsUisECqR8KpnDLwcaZq5TPr/openclaude.git"
       },
