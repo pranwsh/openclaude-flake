@@ -20,11 +20,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "github"
       },
       "original": {
@@ -37,11 +37,11 @@
     "openclaude-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797922107,
-        "narHash": "sha256-1z/rK8BcGHoeNZoPlJfauOLt9Y2y0ddesZTZSxF0OcA=",
+        "lastModified": 1798602639,
+        "narHash": "sha256-1gJcRd2UGlh69EAd7v0CIVZ85aSKJuuMa+8I5Welizs=",
         "ref": "refs/heads/main",
-        "rev": "8d122b0ea09c625545e2a0f8b403fcc7b5a03737",
-        "revCount": 1657,
+        "rev": "b28881667578ddc688efb910fc04c5075ea23a68",
+        "revCount": 1747,
         "type": "git",
         "url": "https://node.gitlawb.com/z6MkqDnb7Siv3Cwj7pGJq4T5EsUisECqR8KpnDLwcaZq5TPr/openclaude.git"
       },
